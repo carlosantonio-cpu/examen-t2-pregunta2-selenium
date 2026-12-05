@@ -217,6 +217,51 @@
           "id": "87ba7169-dc21-4191-9649-3e4baf9f3910"
         }
       ]
+    },
+    {
+      "id": "ae618dc4-929f-4603-b283-117a175e6657",
+      "name": "CamposVacios",
+      "commands": [
+        {
+          "id": "4bab0d5d-72df-4c38-8bbb-1640dbbbf1ca",
+          "command": "open",
+          "target": "file:///F:/Charlie/ESTUDIOS/CIBERTEC/Ciclo%207/Modulo%201/Pruebas%20de%20Software/T2/t2/login_acmebank.html",
+          "value": ""
+        },
+        {
+          "command": "click",
+          "target": "id=loginBtn",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "ca16c317-fe9a-4ccd-8230-be3fb6b19860",
+          "targets": [
+            [
+              "id=loginBtn",
+              "id"
+            ],
+            [
+              "css=button",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@id='loginBtn'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//button[contains(.,'Iniciar Sesión')]",
+              "xpath:innerText"
+            ]
+          ]
+        },
+        {
+          "command": "assertText",
+          "target": "id=mensaje",
+          "value": "Todos los campos son obligatorios",
+          "id": "d675029b-15a1-4283-b823-0bd5519fc273"
+        }
+      ]
     }
   ],
   "snapshot": {
