@@ -118,6 +118,105 @@
           "id": "523eb6b4-4abe-47a0-83c1-51a0b0227844"
         }
       ]
+    },
+    {
+      "id": "d832139c-fd45-49db-85ce-aa0c96b71193",
+      "name": "CredencialesInvalidas",
+      "commands": [
+        {
+          "id": "77c6f974-68ae-4259-9028-b8b37fa9fb42",
+          "command": "open",
+          "target": "file:///F:/Charlie/ESTUDIOS/CIBERTEC/Ciclo%207/Modulo%201/Pruebas%20de%20Software/T2/t2/login_acmebank.html",
+          "value": ""
+        },
+        {
+          "command": "type",
+          "target": "id=username",
+          "value": "usuarioIncorrecto",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "2fe8f896-4792-442d-b8dc-6f9a8a81ebc6",
+          "targets": [
+            [
+              "id=username",
+              "id"
+            ],
+            [
+              "name=username",
+              "name"
+            ],
+            [
+              "css=#username",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='username'])[1]",
+              "xpath:attributes"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "id=password",
+          "value": "claveIncorrecta",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "fff7a8b0-1c70-47f6-aae7-7e05f0e352d3",
+          "targets": [
+            [
+              "id=password",
+              "id"
+            ],
+            [
+              "name=password",
+              "name"
+            ],
+            [
+              "css=#password",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='password'])[1]",
+              "xpath:attributes"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "id=loginBtn",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "ca75392d-2019-423f-9f12-31669436ae93",
+          "targets": [
+            [
+              "id=loginBtn",
+              "id"
+            ],
+            [
+              "css=button",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@id='loginBtn'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//button[contains(.,'Iniciar Sesión')]",
+              "xpath:innerText"
+            ]
+          ]
+        },
+        {
+          "command": "assertText",
+          "target": "id=mensaje",
+          "value": "Credenciales inválidas",
+          "id": "87ba7169-dc21-4191-9649-3e4baf9f3910"
+        }
+      ]
     }
   ],
   "snapshot": {
