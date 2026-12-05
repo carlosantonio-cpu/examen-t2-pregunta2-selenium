@@ -1,0 +1,130 @@
+{
+  "id": "2a682cdd-5666-4399-a6bf-624497225d8a",
+  "version": "3.0",
+  "name": "ACMEBank",
+  "url": "http://www.google.com",
+  "urls": [
+    "http://www.google.com"
+  ],
+  "plugins": [],
+  "suites": [
+    {
+      "id": "c77be905-ba69-4c2e-9c67-2ccb8ca7df6d",
+      "name": "New Suite",
+      "parallel": false,
+      "persistSession": false,
+      "tests": [
+        "93243a43-0ab3-4871-a5ea-7274f7cc6760"
+      ],
+      "timeout": 30000
+    }
+  ],
+  "tests": [
+    {
+      "id": "93243a43-0ab3-4871-a5ea-7274f7cc6760",
+      "name": "LoginExitoso",
+      "commands": [
+        {
+          "id": "af71ebe5-57f0-4ba6-848c-981515c3a523",
+          "command": "open",
+          "target": "file:///F:/Charlie/ESTUDIOS/CIBERTEC/Ciclo%207/Modulo%201/Pruebas%20de%20Software/T2/t2/login_acmebank.html",
+          "value": ""
+        },
+        {
+          "command": "type",
+          "target": "id=username",
+          "value": "admin",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "814f2fe7-dafa-4d7b-bb50-3c7c03424886",
+          "targets": [
+            [
+              "id=username",
+              "id"
+            ],
+            [
+              "name=username",
+              "name"
+            ],
+            [
+              "css=#username",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='username'])[1]",
+              "xpath:attributes"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "id=password",
+          "value": "12345",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "2d3c8c40-7cbd-40fb-9272-4fbf8a5fdb7c",
+          "targets": [
+            [
+              "id=password",
+              "id"
+            ],
+            [
+              "name=password",
+              "name"
+            ],
+            [
+              "css=#password",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='password'])[1]",
+              "xpath:attributes"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "id=loginBtn",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "b05ad7e5-a973-4c92-a4e6-c4e2b3b55ddd",
+          "targets": [
+            [
+              "id=loginBtn",
+              "id"
+            ],
+            [
+              "css=button",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@id='loginBtn'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//button[contains(.,'Iniciar Sesión')]",
+              "xpath:innerText"
+            ]
+          ]
+        },
+        {
+          "command": "assertText",
+          "target": "id=mensaje",
+          "value": "Bienvenido, admin",
+          "id": "523eb6b4-4abe-47a0-83c1-51a0b0227844"
+        }
+      ]
+    }
+  ],
+  "snapshot": {
+    "dependencies": {},
+    "tests": [],
+    "jest": {
+      "extraGlobals": []
+    }
+  }
+}
